@@ -1,5 +1,11 @@
 papers:
 
+  - title: "σTransfer: Uncertainty Transfer from Small to Large Networks under μP"
+    authors: "Richard Bergna, <b>Fernando Ruiz Mazo</b>, Nicolò Felicioni, José Miguel Hernández-Lobato, Kamil Ciosek"
+    venue: "ICLR 2027"
+    paper_pdf: "https://arxiv.org/abs/2610.11668"
+    selected: y
+
   - title: "Frozen Priors, Fluid Forecasts: Prequential Uncertainty for Low-Data Deployment with Pretrained Generative Models"
     authors: "<b>Fernando Ruiz Mazo</b>, Vikas Garg"
     venue: "ICLR 2026"
