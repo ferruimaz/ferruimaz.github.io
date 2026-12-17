@@ -3,6 +3,7 @@ papers:
   - title: "σTransfer: Uncertainty Transfer from Small to Large Networks under μP"
     authors: "Richard Bergna, <b>Fernando Ruiz Mazo</b>, Nicolò Felicioni, José Miguel Hernández-Lobato, Kamil Ciosek"
     venue: "ICLR 2027"
+    collaborator: "Spotify"
     paper_pdf: "https://arxiv.org/abs/2610.11668"
     selected: y
 
