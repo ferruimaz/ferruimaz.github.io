@@ -68,7 +68,7 @@
     <section class="header">
       <div class="row">
         <div class="three columns">
-          <a href="{{ site.baseurl }}/"><img class="u-max-full-width" src='{{ site.baseurl }}{{ site.data.main_info.profile_pic }}'></a>
+          <a href="{{ site.baseurl }}/"><img width="944" height="1307" alt="{{ site.data.main_info.name }}" class="u-max-full-width" src='{{ site.baseurl }}{{ site.data.main_info.profile_pic }}'></a>
         </div>
         <div class="nine columns main-description">
             <h1>{{ site.data.main_info.name }}</h1>
@@ -93,12 +93,12 @@
       </div>
     </section>
 
-    <div class="navbar-spacer"></div>
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Main navigation">
       <div class="container">
         <ul class="navbar-list">
-          <li class="navbar-item"><a class="navbar-link" href={{ "/index.html#bio" | prepend: site.baseurl }}>Bio</a></li>
-          <li class="navbar-item"><a class="navbar-link" href={{ "/index.html#publications" | prepend: site.baseurl }}>Publications</a></li>
+          <li class="navbar-item"><a class="navbar-link" href="{{ site.baseurl }}/index.html#bio">Bio</a></li>
+          <li class="navbar-item"><a class="navbar-link" href="{{ site.baseurl }}/index.html#publications">Publications</a></li>
+          <li class="navbar-item"><a class="navbar-link" href="{{ site.baseurl }}/index.html#blog">Blog</a></li>
         </ul>
       </div>
     </nav>

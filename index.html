@@ -37,6 +37,10 @@ title: Home
           <a class="button" href="{{ paper.paper_pdf }}" target="_blank">Paper</a>
         {% endif %}
 
+        {% if paper.blog %}
+          <a class="button" href="{{ site.baseurl }}/blog/{{ paper.blog }}.html">Blog post</a>
+        {% endif %}
+
         {% if paper.code %}
           <a class="button" href="{{ paper.code }}" target="_blank">Code</a>
         {% endif %}
@@ -44,3 +48,15 @@ title: Home
     </div>
   {% endfor %}
 </div>
+
+<!-- ========== BLOG ========== -->
+<section class="docs-section" id="blog" aria-labelledby="blog-heading">
+  <h4 id="blog-heading">Blog</h4>
+  {% assign posts = site.data.blog | sort: 'date' | reverse %}
+  {% for post in posts %}
+    <article class="blog-entry">
+      <time datetime="{{ post.date }}">{{ post.date | date: "%B %Y" }}</time>
+      <a href="{{ site.baseurl }}/blog/{{ post.slug }}.html">{{ post.title | escape }}</a>
+    </article>
+  {% endfor %}
+</section>
