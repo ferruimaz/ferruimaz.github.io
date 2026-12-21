@@ -16,6 +16,8 @@
   –––––––––––––––––––––––––––––––––––––––––––––––––– -->
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
+  <script src="{{ site.baseurl }}/libs/custom/theme.js"></script>
+
   <!-- FONT
   –––––––––––––––––––––––––––––––––––––––––––––––––– -->
   <link rel="preload" href="{{ site.baseurl }}/assets/fonts/stix/STIXTwoText-Regular.woff" as="font" type="font/woff" crossorigin>
@@ -25,7 +27,8 @@
   –––––––––––––––––––––––––––––––––––––––––––––––––– -->
   <link rel="stylesheet" href={{ "/libs/external/skeleton/normalize.css" | prepend: site.baseurl }}>
   <link rel="stylesheet" href={{ "/libs/external/skeleton/skeleton.css" | prepend: site.baseurl }}>
-  <link rel="stylesheet" href="{{ site.baseurl }}/libs/custom/my_css.css?v=4">
+  <link rel="stylesheet" href="{{ site.baseurl }}/libs/custom/my_css.css?v=5">
+  <link rel="stylesheet" href="{{ site.baseurl }}/libs/custom/theme.css">
 
   <!-- JQuery
   –––––––––––––––––––––––––––––––––––––––––––––––––– -->
@@ -100,6 +103,9 @@
           <li class="navbar-item"><a class="navbar-link" href="{{ site.baseurl }}/index.html#bio">Bio</a></li>
           <li class="navbar-item"><a class="navbar-link" href="{{ site.baseurl }}/index.html#publications">Publications</a></li>
           <li class="navbar-item"><a class="navbar-link" href="{{ site.baseurl }}/index.html#blog">Blog</a></li>
+          <li class="navbar-item theme-item">
+            <button type="button" class="theme-toggle" aria-label="Dark mode" hidden></button>
+          </li>
         </ul>
       </div>
     </nav>

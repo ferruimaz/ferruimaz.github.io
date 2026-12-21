@@ -1,6 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 372 232" width="372" height="232">
   <title>σTransfer — validation loss by prior precision</title>
   <desc>Illustrative regression example from Figure 5. Dots mark the optimal precision for each width.</desc>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      text { fill: #dce3e4; }
+      [stroke="#bac5cb"] { stroke: #53676c; }
+      [stroke="#00746f"] { stroke: #68d4c4; }
+      [stroke="#617797"] { stroke: #a4b9e8; }
+      [stroke="#b84b29"] { stroke: #faa17a; }
+      [stroke="#253f5a"] { stroke: #a6cfee; }
+      [fill="#00746f"] { fill: #68d4c4; }
+      [fill="#617797"] { fill: #a4b9e8; }
+      [fill="#b84b29"] { fill: #faa17a; }
+      [fill="#253f5a"] { fill: #a6cfee; }
+      circle { stroke: #141b1e; }
+    }
+  </style>
   <g fill="#253846" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle">
     <text x="200" y="16" font-size="16" font-weight="600">σTransfer</text>
     <text transform="translate(16 111) rotate(-90)">Validation loss</text>
