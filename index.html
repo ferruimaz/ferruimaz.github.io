@@ -66,7 +66,9 @@ title: Home
         {% if post.plots %}
           <div class="post-plots">
             {% for plot in post.plots %}
-              <img src="{{ site.baseurl }}/assets/blog/{{ plot.file }}?v=3" alt="{{ plot.alt | escape }}" width="372" height="232">
+              <div role="img" aria-label="{{ plot.alt | escape }}">
+                {% include_relative assets/blog/{{ plot.file }} %}
+              </div>
             {% endfor %}
           </div>
         {% endif %}

@@ -159,7 +159,23 @@ h4 {
   max-width: 77rem;
   margin: 2.6rem auto 1.8rem;
 }
-.post-plots img { display: block; width: 100%; height: auto; }
+.post-plots svg { display: block; width: 100%; height: auto; }
+@media screen {
+  [data-theme="dark"] .post-preview {
+    --ink: #fff;
+    --accent: #a4eee3;
+    --muted: #c6d3d7;
+  }
+  [data-theme="dark"] .post-preview p { color: #edf2f3; }
+  [data-theme="dark"] .post-plots text { fill: #f5f8fa; font-size: 14px; }
+  [data-theme="dark"] .post-plots .plot-heading { fill: #fff; font-size: 17px; }
+  [data-theme="dark"] .post-plots .plot-axis { stroke: #b7c8ce; }
+  [data-theme="dark"] .post-plots .plot-guide { stroke: #63797e; }
+  [data-theme="dark"] .post-plots .plot-teal { color: #68d4c4; }
+  [data-theme="dark"] .post-plots .plot-slate { color: #a4b9e8; }
+  [data-theme="dark"] .post-plots .plot-rust { color: #faa17a; }
+  [data-theme="dark"] .post-plots circle { stroke: var(--page); }
+}
 .read-post {
   display: inline-flex;
   align-items: center;
