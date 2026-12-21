@@ -2,8 +2,8 @@
   title: "σTransfer — Transferring uncertainty across neural networks of different widths"
   date: "2026-12-21"
   summary: >-
-    Can we tune the uncertainty of a large neural network using a much smaller one?
-    In this post, I explain the main ideas behind our ICLR 2027 paper, starting
+    Can the uncertainty of a large neural network be tuned using a much smaller one?
+    This post explains the main ideas behind the ICLR 2027 paper, starting
     from Bayesian inference and building towards σTransfer.
   plots:
     - file: classical-laplace.svg
