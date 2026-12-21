@@ -18,13 +18,14 @@
 
   <!-- FONT
   –––––––––––––––––––––––––––––––––––––––––––––––––– -->
-  <link href='https://fonts.googleapis.com/css?family=Raleway:400,300,600' rel='stylesheet' type='text/css'>
+  <link rel="preload" href="{{ site.baseurl }}/assets/fonts/stix/STIXTwoText-Regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="{{ site.baseurl }}/assets/fonts/stix/STIXTwoText-SemiBold.woff" as="font" type="font/woff" crossorigin>
 
   <!-- CSS
   –––––––––––––––––––––––––––––––––––––––––––––––––– -->
   <link rel="stylesheet" href={{ "/libs/external/skeleton/normalize.css" | prepend: site.baseurl }}>
   <link rel="stylesheet" href={{ "/libs/external/skeleton/skeleton.css" | prepend: site.baseurl }}>
-  <link rel="stylesheet" href="{{ site.baseurl }}/libs/custom/my_css.css?v=3">
+  <link rel="stylesheet" href="{{ site.baseurl }}/libs/custom/my_css.css?v=4">
 
   <!-- JQuery
   –––––––––––––––––––––––––––––––––––––––––––––––––– -->
@@ -131,7 +132,7 @@
       </div>
     </div>
 
-    <div class="footer" style="text-align: center; font-size: 0.85em; color: #aaa; padding: 10px 0 20px;">
+    <div class="footer template-credit">
       Page template by <a href="https://faculty.washington.edu/msaveski/" target="_blank">Martin Saveski</a>, gratefully acknowledged.
     </div>
 
