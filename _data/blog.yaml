@@ -1,3 +1,12 @@
 - slug: sigma-transfer
   title: "σTransfer — Transferring uncertainty across neural networks of different widths"
   date: "2026-12-21"
+  summary: >-
+    Can we tune the uncertainty of a large neural network using a much smaller one?
+    In this post, I explain the main ideas behind our ICLR 2027 paper, starting
+    from Bayesian inference and building towards σTransfer.
+  plots:
+    - file: classical-laplace.svg
+      alt: "In this regression example, the optimal log₂ prior precision shifts from −7 to −9 to −11 as network width increases from 128 to 512 to 2048."
+    - file: sigma-transfer.svg
+      alt: "With σTransfer, the validation loss curves for all three widths coincide in this example. Their minimum is at log₂ prior precision zero."

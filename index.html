@@ -10,7 +10,11 @@ title: Home
   </p>
 
   <p>
-  My research lies at the intersection of pure mathematics, statistics, and machine learning. I am currently interested in understanding in-context learning in transformers -- in particular on when and under which conditions we can guarantee it will happen. I am also interested in Prior-Data Fitted Networks (PFNs) and their theoretical guarantees.
+  My research interests lie broadly in mathematical statistics, probability and machine learning. I am particularly interested in developing a mathematical understanding of modern learning algorithms and establishing statistical guarantees for their behaviour.
+  </p>
+
+  <p>
+  Some of the questions I currently think about concern how neural networks learn from context, how we can quantify uncertainty in their predictions, and how models trained on synthetic data can adapt to real-world environments.
   </p>
 
   <p>
@@ -55,8 +59,19 @@ title: Home
   {% assign posts = site.data.blog | sort: 'date' | reverse %}
   {% for post in posts %}
     <article class="blog-entry">
-      <time datetime="{{ post.date }}">{{ post.date | date: "%B %Y" }}</time>
-      <a href="{{ site.baseurl }}/blog/{{ post.slug }}.html">{{ post.title | escape }}</a>
+      <a class="post-preview" href="{{ site.baseurl }}/blog/{{ post.slug }}.html" aria-labelledby="title-{{ post.slug }}">
+        <time datetime="{{ post.date }}">{{ post.date | date: "%B %Y" }}</time>
+        <h5 id="title-{{ post.slug }}">{{ post.title | escape }}</h5>
+        {% if post.summary %}<p>{{ post.summary | escape }}</p>{% endif %}
+        {% if post.plots %}
+          <div class="post-plots">
+            {% for plot in post.plots %}
+              <img src="{{ site.baseurl }}/assets/blog/{{ plot.file }}" alt="{{ plot.alt | escape }}" width="372" height="232">
+            {% endfor %}
+          </div>
+        {% endif %}
+        <span class="read-post">Read the post <span aria-hidden="true">→</span></span>
+      </a>
     </article>
   {% endfor %}
 </section>

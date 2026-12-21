@@ -67,22 +67,53 @@ h4 {
   background: #f3f6fb;
   border-color: #003087;
 }
-.blog-entry {
-  display: grid;
-  grid-template-columns: 13rem minmax(0, 1fr);
-  align-items: baseline;
-  gap: .5rem 1.6rem;
+.blog-entry + .blog-entry {
+  margin-top: 3.2rem;
+  padding-top: 3.2rem;
+  border-top: 1px solid #e6e9ed;
 }
-.blog-entry + .blog-entry { margin-top: 2rem; }
-.blog-entry time { color: #606976; font-size: 1.4rem; }
-.blog-entry a {
-  font-size: 1.65rem;
-  line-height: 1.5;
-  font-weight: 600;
+.post-preview {
+  display: block;
+  color: inherit;
   text-decoration: none;
-  text-wrap: pretty;
 }
-.blog-entry a:hover, .blog-entry a:focus { text-decoration: underline; }
+.post-preview time { color: #606976; font-size: 1.4rem; }
+.post-preview h5 {
+  margin: .6rem 0 1.1rem;
+  font-size: clamp(2rem, 3vw, 2.45rem);
+  line-height: 1.3;
+  font-weight: 600;
+  letter-spacing: -.03rem;
+  text-wrap: balance;
+}
+.post-preview p { margin-bottom: 0; text-wrap: pretty; }
+.post-plots {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+  max-width: 77rem;
+  margin: 2.6rem auto 1.8rem;
+}
+.post-plots img { display: block; width: 100%; height: auto; }
+.read-post {
+  display: inline-flex;
+  align-items: center;
+  gap: .7rem;
+  color: #003087;
+  font-weight: 600;
+}
+.read-post span { font: 2rem/1 Georgia, serif; }
+.post-preview:hover { color: inherit; }
+.post-preview:is(:hover, :focus-visible) h5 { color: #003087; }
+.post-preview:focus-visible { outline: 2px solid #003087; outline-offset: 7px; }
+@media (prefers-reduced-motion: no-preference) {
+  .post-preview h5 { transition: color .18s ease; }
+  .read-post span { transition: transform .18s ease; }
+  .post-preview:is(:hover, :focus-visible) .read-post span { transform: translateX(4px); }
+}
+@media (max-width: 690px) {
+  .post-plots { grid-template-columns: 1fr; max-width: 37.2rem; gap: 2.6rem; }
+}
 .section-header {
   text-transform: uppercase;
   font-size: 1.5rem;
@@ -162,7 +193,6 @@ h4 {
   .navbar-list { justify-content: space-between; gap: .5rem; }
   .navbar-link { font-size: 1.1rem; letter-spacing: .11rem; line-height: 5rem; }
   .paper .button { min-height: 42px; }
-  .blog-entry { grid-template-columns: 1fr; }
   .docs-section p { overflow-wrap: anywhere; }
   .footer .row .columns { width: 100%; margin: 0 0 .5rem; }
 }
