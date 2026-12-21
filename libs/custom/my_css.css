@@ -14,13 +14,22 @@ h4 {
 }
 .header .row {
   display: grid;
-  grid-template-columns: clamp(118px, 20vw, 180px) minmax(0, 1fr);
+  grid-template-columns: clamp(96px, 12vw, 108px) minmax(0, 1fr);
   align-items: center;
-  gap: clamp(20px, 4vw, 40px);
+  gap: clamp(20px, 3vw, 30px);
 }
 .header .row::after { display: none; }
 .header .row .columns { width: auto; margin: 0; }
-.header img { display: block; width: 100%; height: auto; }
+.header img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto 944 / 1307;
+  object-fit: contain;
+}
+@media (min-width: 601px) {
+  .header img { border-radius: 5px; }
+}
 .main-description h1 {
   font-size: clamp(3.2rem, 5.5vw, 5rem);
   margin: 0 0 .4rem;
